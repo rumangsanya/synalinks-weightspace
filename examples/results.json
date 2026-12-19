@@ -1,0 +1,827 @@
+{
+  "task": "xor-quadrants classifier from scratch, no gradients",
+  "zero_evaluation_mean": 0.4987,
+  "budgeted_mean": 0.7546,
+  "runs": [
+    {
+      "seed": 0,
+      "zero_evaluation_val_accuracy": 0.4933,
+      "budgeted_val_accuracy": 0.7,
+      "evaluations_used": 750,
+      "final_params": 62,
+      "history": [
+        {
+          "round": 0,
+          "val": 0.4579215610455296,
+          "evaluations": 0
+        },
+        {
+          "round": 1,
+          "val": 0.5721114122996656,
+          "evaluations": 25
+        },
+        {
+          "round": 2,
+          "val": 0.5772733536769713,
+          "evaluations": 50
+        },
+        {
+          "round": 3,
+          "val": 0.6183276290897012,
+          "evaluations": 75
+        },
+        {
+          "round": 4,
+          "val": 0.6514848609593535,
+          "evaluations": 100
+        },
+        {
+          "round": 5,
+          "val": 0.6514848609593535,
+          "evaluations": 125
+        },
+        {
+          "round": 6,
+          "val": 0.6514848609593535,
+          "evaluations": 150
+        },
+        {
+          "round": 7,
+          "val": 0.6514848609593535,
+          "evaluations": 175
+        },
+        {
+          "round": 8,
+          "val": 0.6514848609593535,
+          "evaluations": 200
+        },
+        {
+          "round": 9,
+          "val": 0.6514848609593535,
+          "evaluations": 225
+        },
+        {
+          "round": 10,
+          "val": 0.6514848609593535,
+          "evaluations": 250
+        },
+        {
+          "round": 11,
+          "val": 0.6514848609593535,
+          "evaluations": 275
+        },
+        {
+          "round": 12,
+          "val": 0.6514848609593535,
+          "evaluations": 300
+        },
+        {
+          "round": 13,
+          "val": 0.6514848609593535,
+          "evaluations": 325
+        },
+        {
+          "round": 14,
+          "val": 0.6514848609593535,
+          "evaluations": 350
+        },
+        {
+          "round": 15,
+          "val": 0.6514848609593535,
+          "evaluations": 375
+        },
+        {
+          "round": 16,
+          "val": 0.6514848609593535,
+          "evaluations": 400
+        },
+        {
+          "round": 17,
+          "val": 0.6514848609593535,
+          "evaluations": 425
+        },
+        {
+          "round": 18,
+          "val": 0.6514848609593535,
+          "evaluations": 450
+        },
+        {
+          "round": 19,
+          "val": 0.6514848609593535,
+          "evaluations": 475
+        },
+        {
+          "round": 20,
+          "val": 0.6530624869052848,
+          "evaluations": 500
+        },
+        {
+          "round": 21,
+          "val": 0.6530624869052848,
+          "evaluations": 525
+        },
+        {
+          "round": 22,
+          "val": 0.6530624869052848,
+          "evaluations": 550
+        },
+        {
+          "round": 23,
+          "val": 0.6595412440107692,
+          "evaluations": 575
+        },
+        {
+          "round": 24,
+          "val": 0.6595412440107692,
+          "evaluations": 600
+        },
+        {
+          "round": 25,
+          "val": 0.6595412440107692,
+          "evaluations": 625
+        },
+        {
+          "round": 26,
+          "val": 0.6595412440107692,
+          "evaluations": 650
+        },
+        {
+          "round": 27,
+          "val": 0.6595412440107692,
+          "evaluations": 675
+        },
+        {
+          "round": 28,
+          "val": 0.6595412440107692,
+          "evaluations": 700
+        },
+        {
+          "round": 29,
+          "val": 0.6595412440107692,
+          "evaluations": 725
+        },
+        {
+          "round": 30,
+          "val": 0.6595412440107692,
+          "evaluations": 750
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "zero_evaluation_val_accuracy": 0.4467,
+      "budgeted_val_accuracy": 0.7933,
+      "evaluations_used": 750,
+      "final_params": 62,
+      "history": [
+        {
+          "round": 0,
+          "val": 0.41185863388959165,
+          "evaluations": 0
+        },
+        {
+          "round": 1,
+          "val": 0.6244694521159879,
+          "evaluations": 25
+        },
+        {
+          "round": 2,
+          "val": 0.6803454283888858,
+          "evaluations": 50
+        },
+        {
+          "round": 3,
+          "val": 0.7139390361918808,
+          "evaluations": 75
+        },
+        {
+          "round": 4,
+          "val": 0.7139390361918808,
+          "evaluations": 100
+        },
+        {
+          "round": 5,
+          "val": 0.7205605419268879,
+          "evaluations": 125
+        },
+        {
+          "round": 6,
+          "val": 0.7205605419268879,
+          "evaluations": 150
+        },
+        {
+          "round": 7,
+          "val": 0.7205605419268879,
+          "evaluations": 175
+        },
+        {
+          "round": 8,
+          "val": 0.7396616878237401,
+          "evaluations": 200
+        },
+        {
+          "round": 9,
+          "val": 0.7396616878237401,
+          "evaluations": 225
+        },
+        {
+          "round": 10,
+          "val": 0.7396616878237401,
+          "evaluations": 250
+        },
+        {
+          "round": 11,
+          "val": 0.7396616878237401,
+          "evaluations": 275
+        },
+        {
+          "round": 12,
+          "val": 0.7396616878237401,
+          "evaluations": 300
+        },
+        {
+          "round": 13,
+          "val": 0.7396616878237401,
+          "evaluations": 325
+        },
+        {
+          "round": 14,
+          "val": 0.7396616878237401,
+          "evaluations": 350
+        },
+        {
+          "round": 15,
+          "val": 0.7396616878237401,
+          "evaluations": 375
+        },
+        {
+          "round": 16,
+          "val": 0.7396616878237401,
+          "evaluations": 400
+        },
+        {
+          "round": 17,
+          "val": 0.7396616878237401,
+          "evaluations": 425
+        },
+        {
+          "round": 18,
+          "val": 0.7396616878237401,
+          "evaluations": 450
+        },
+        {
+          "round": 19,
+          "val": 0.7396616878237401,
+          "evaluations": 475
+        },
+        {
+          "round": 20,
+          "val": 0.7396616878237401,
+          "evaluations": 500
+        },
+        {
+          "round": 21,
+          "val": 0.7396616878237401,
+          "evaluations": 525
+        },
+        {
+          "round": 22,
+          "val": 0.7396616878237401,
+          "evaluations": 550
+        },
+        {
+          "round": 23,
+          "val": 0.7396616878237401,
+          "evaluations": 575
+        },
+        {
+          "round": 24,
+          "val": 0.7396616878237401,
+          "evaluations": 600
+        },
+        {
+          "round": 25,
+          "val": 0.7396616878237401,
+          "evaluations": 625
+        },
+        {
+          "round": 26,
+          "val": 0.7613153120287433,
+          "evaluations": 650
+        },
+        {
+          "round": 27,
+          "val": 0.7613153120287433,
+          "evaluations": 675
+        },
+        {
+          "round": 28,
+          "val": 0.7613153120287433,
+          "evaluations": 700
+        },
+        {
+          "round": 29,
+          "val": 0.7613153120287433,
+          "evaluations": 725
+        },
+        {
+          "round": 30,
+          "val": 0.7613153120287433,
+          "evaluations": 750
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "zero_evaluation_val_accuracy": 0.5867,
+      "budgeted_val_accuracy": 0.8133,
+      "evaluations_used": 750,
+      "final_params": 52,
+      "history": [
+        {
+          "round": 0,
+          "val": 0.5524792333437795,
+          "evaluations": 0
+        },
+        {
+          "round": 1,
+          "val": 0.7053465007372652,
+          "evaluations": 25
+        },
+        {
+          "round": 2,
+          "val": 0.7222814429531899,
+          "evaluations": 50
+        },
+        {
+          "round": 3,
+          "val": 0.7222814429531899,
+          "evaluations": 75
+        },
+        {
+          "round": 4,
+          "val": 0.7289921018482799,
+          "evaluations": 100
+        },
+        {
+          "round": 5,
+          "val": 0.7321397819712008,
+          "evaluations": 125
+        },
+        {
+          "round": 6,
+          "val": 0.7322094698872949,
+          "evaluations": 150
+        },
+        {
+          "round": 7,
+          "val": 0.7346148472090317,
+          "evaluations": 175
+        },
+        {
+          "round": 8,
+          "val": 0.7346148472090317,
+          "evaluations": 200
+        },
+        {
+          "round": 9,
+          "val": 0.7430549592759078,
+          "evaluations": 225
+        },
+        {
+          "round": 10,
+          "val": 0.7430549592759078,
+          "evaluations": 250
+        },
+        {
+          "round": 11,
+          "val": 0.7562176701194115,
+          "evaluations": 275
+        },
+        {
+          "round": 12,
+          "val": 0.763298494845972,
+          "evaluations": 300
+        },
+        {
+          "round": 13,
+          "val": 0.763298494845972,
+          "evaluations": 325
+        },
+        {
+          "round": 14,
+          "val": 0.763298494845972,
+          "evaluations": 350
+        },
+        {
+          "round": 15,
+          "val": 0.7663862464490734,
+          "evaluations": 375
+        },
+        {
+          "round": 16,
+          "val": 0.7663862464490734,
+          "evaluations": 400
+        },
+        {
+          "round": 17,
+          "val": 0.7663862464490734,
+          "evaluations": 425
+        },
+        {
+          "round": 18,
+          "val": 0.7665231884839451,
+          "evaluations": 450
+        },
+        {
+          "round": 19,
+          "val": 0.786353766743892,
+          "evaluations": 475
+        },
+        {
+          "round": 20,
+          "val": 0.786353766743892,
+          "evaluations": 500
+        },
+        {
+          "round": 21,
+          "val": 0.786353766743892,
+          "evaluations": 525
+        },
+        {
+          "round": 22,
+          "val": 0.786353766743892,
+          "evaluations": 550
+        },
+        {
+          "round": 23,
+          "val": 0.786353766743892,
+          "evaluations": 575
+        },
+        {
+          "round": 24,
+          "val": 0.786353766743892,
+          "evaluations": 600
+        },
+        {
+          "round": 25,
+          "val": 0.786353766743892,
+          "evaluations": 625
+        },
+        {
+          "round": 26,
+          "val": 0.786353766743892,
+          "evaluations": 650
+        },
+        {
+          "round": 27,
+          "val": 0.786353766743892,
+          "evaluations": 675
+        },
+        {
+          "round": 28,
+          "val": 0.786353766743892,
+          "evaluations": 700
+        },
+        {
+          "round": 29,
+          "val": 0.786353766743892,
+          "evaluations": 725
+        },
+        {
+          "round": 30,
+          "val": 0.786353766743892,
+          "evaluations": 750
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "zero_evaluation_val_accuracy": 0.4267,
+      "budgeted_val_accuracy": 0.6533,
+      "evaluations_used": 750,
+      "final_params": 42,
+      "history": [
+        {
+          "round": 0,
+          "val": 0.3895796356191571,
+          "evaluations": 0
+        },
+        {
+          "round": 1,
+          "val": 0.5906802880028806,
+          "evaluations": 25
+        },
+        {
+          "round": 2,
+          "val": 0.5906802880028806,
+          "evaluations": 50
+        },
+        {
+          "round": 3,
+          "val": 0.5906802880028806,
+          "evaluations": 75
+        },
+        {
+          "round": 4,
+          "val": 0.5906802880028806,
+          "evaluations": 100
+        },
+        {
+          "round": 5,
+          "val": 0.5906802880028806,
+          "evaluations": 125
+        },
+        {
+          "round": 6,
+          "val": 0.5906802880028806,
+          "evaluations": 150
+        },
+        {
+          "round": 7,
+          "val": 0.5906802880028806,
+          "evaluations": 175
+        },
+        {
+          "round": 8,
+          "val": 0.5906802880028806,
+          "evaluations": 200
+        },
+        {
+          "round": 9,
+          "val": 0.5906802880028806,
+          "evaluations": 225
+        },
+        {
+          "round": 10,
+          "val": 0.5906802880028806,
+          "evaluations": 250
+        },
+        {
+          "round": 11,
+          "val": 0.5906802880028806,
+          "evaluations": 275
+        },
+        {
+          "round": 12,
+          "val": 0.5906802880028806,
+          "evaluations": 300
+        },
+        {
+          "round": 13,
+          "val": 0.5906802880028806,
+          "evaluations": 325
+        },
+        {
+          "round": 14,
+          "val": 0.5906802880028806,
+          "evaluations": 350
+        },
+        {
+          "round": 15,
+          "val": 0.5906802880028806,
+          "evaluations": 375
+        },
+        {
+          "round": 16,
+          "val": 0.5906802880028806,
+          "evaluations": 400
+        },
+        {
+          "round": 17,
+          "val": 0.5906802880028806,
+          "evaluations": 425
+        },
+        {
+          "round": 18,
+          "val": 0.5906802880028806,
+          "evaluations": 450
+        },
+        {
+          "round": 19,
+          "val": 0.5906802880028806,
+          "evaluations": 475
+        },
+        {
+          "round": 20,
+          "val": 0.5906802880028806,
+          "evaluations": 500
+        },
+        {
+          "round": 21,
+          "val": 0.5906802880028806,
+          "evaluations": 525
+        },
+        {
+          "round": 22,
+          "val": 0.5906802880028806,
+          "evaluations": 550
+        },
+        {
+          "round": 23,
+          "val": 0.5906802880028806,
+          "evaluations": 575
+        },
+        {
+          "round": 24,
+          "val": 0.5906802880028806,
+          "evaluations": 600
+        },
+        {
+          "round": 25,
+          "val": 0.5906802880028806,
+          "evaluations": 625
+        },
+        {
+          "round": 26,
+          "val": 0.5906802880028806,
+          "evaluations": 650
+        },
+        {
+          "round": 27,
+          "val": 0.5906802880028806,
+          "evaluations": 675
+        },
+        {
+          "round": 28,
+          "val": 0.5906802880028806,
+          "evaluations": 700
+        },
+        {
+          "round": 29,
+          "val": 0.597009796088134,
+          "evaluations": 725
+        },
+        {
+          "round": 30,
+          "val": 0.597009796088134,
+          "evaluations": 750
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "zero_evaluation_val_accuracy": 0.54,
+      "budgeted_val_accuracy": 0.8133,
+      "evaluations_used": 750,
+      "final_params": 62,
+      "history": [
+        {
+          "round": 0,
+          "val": 0.5033241134171758,
+          "evaluations": 0
+        },
+        {
+          "round": 1,
+          "val": 0.5723689152167233,
+          "evaluations": 25
+        },
+        {
+          "round": 2,
+          "val": 0.6610671089145189,
+          "evaluations": 50
+        },
+        {
+          "round": 3,
+          "val": 0.6679071297092705,
+          "evaluations": 75
+        },
+        {
+          "round": 4,
+          "val": 0.7084739646033851,
+          "evaluations": 100
+        },
+        {
+          "round": 5,
+          "val": 0.7084739646033851,
+          "evaluations": 125
+        },
+        {
+          "round": 6,
+          "val": 0.7095320142769751,
+          "evaluations": 150
+        },
+        {
+          "round": 7,
+          "val": 0.7095320142769751,
+          "evaluations": 175
+        },
+        {
+          "round": 8,
+          "val": 0.7095320142769751,
+          "evaluations": 200
+        },
+        {
+          "round": 9,
+          "val": 0.7095320142769751,
+          "evaluations": 225
+        },
+        {
+          "round": 10,
+          "val": 0.7095320142769751,
+          "evaluations": 250
+        },
+        {
+          "round": 11,
+          "val": 0.7095320142769751,
+          "evaluations": 275
+        },
+        {
+          "round": 12,
+          "val": 0.7095320142769751,
+          "evaluations": 300
+        },
+        {
+          "round": 13,
+          "val": 0.7095320142769751,
+          "evaluations": 325
+        },
+        {
+          "round": 14,
+          "val": 0.7095320142769751,
+          "evaluations": 350
+        },
+        {
+          "round": 15,
+          "val": 0.7524215576051719,
+          "evaluations": 375
+        },
+        {
+          "round": 16,
+          "val": 0.7524215576051719,
+          "evaluations": 400
+        },
+        {
+          "round": 17,
+          "val": 0.7661271452019187,
+          "evaluations": 425
+        },
+        {
+          "round": 18,
+          "val": 0.7661271452019187,
+          "evaluations": 450
+        },
+        {
+          "round": 19,
+          "val": 0.7661271452019187,
+          "evaluations": 475
+        },
+        {
+          "round": 20,
+          "val": 0.7661271452019187,
+          "evaluations": 500
+        },
+        {
+          "round": 21,
+          "val": 0.7661271452019187,
+          "evaluations": 525
+        },
+        {
+          "round": 22,
+          "val": 0.7661271452019187,
+          "evaluations": 550
+        },
+        {
+          "round": 23,
+          "val": 0.7661271452019187,
+          "evaluations": 575
+        },
+        {
+          "round": 24,
+          "val": 0.7661271452019187,
+          "evaluations": 600
+        },
+        {
+          "round": 25,
+          "val": 0.7661271452019187,
+          "evaluations": 625
+        },
+        {
+          "round": 26,
+          "val": 0.7661271452019187,
+          "evaluations": 650
+        },
+        {
+          "round": 27,
+          "val": 0.7661271452019187,
+          "evaluations": 675
+        },
+        {
+          "round": 28,
+          "val": 0.7661271452019187,
+          "evaluations": 700
+        },
+        {
+          "round": 29,
+          "val": 0.7861724566932052,
+          "evaluations": 725
+        },
+        {
+          "round": 30,
+          "val": 0.7861724566932052,
+          "evaluations": 750
+        }
+      ]
+    }
+  ]
+}
